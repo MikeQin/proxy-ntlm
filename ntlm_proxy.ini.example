@@ -1,0 +1,25 @@
+[proxy]
+# Upstream corporate proxy server (required)
+# Use comma-separated values for failover: proxy1.corp.com:8080,proxy2.corp.com:8080
+server = proxy.corp.com:8080
+
+# NTLM domain — usually uppercase (required)
+domain = CORP
+
+# Your domain username — without domain prefix (required)
+username = jsmith
+
+# Password — omit this line to be prompted interactively (recommended)
+# password = your_password_here
+
+# Local listen port (default: 3128)
+# listen = 3128
+
+# Local bind address (default: 127.0.0.1)
+# bind = 127.0.0.1
+
+# No-proxy bypass list — domains, IPs, CIDR ranges (default: none)
+# no_proxy = localhost,127.0.0.1,.corp.com,10.0.0.0/8
+
+# Max concurrent connections (default: 128)
+# max_workers = 128
